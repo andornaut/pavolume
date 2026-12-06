@@ -76,7 +76,7 @@ jobs:
               --std=c99 --error-exitcode=1 --inline-suppr --check-level=exhaustive \
               --suppressions-list=.cppcheck-suppressions pavolume.c
           '
-          STOCK_NETWORK=bridge stock_run node:24.22.2 -- sh -ec '
+          STOCK_NETWORK=bridge stock_run node:24.23.0 -- sh -ec '
           mkdir -p /scratch/markdown
           cp tests/container/package.json tests/container/package-lock.json /scratch/markdown/
           npm ci --prefix /scratch/markdown --ignore-scripts --no-audit --no-fund --maxsockets=1
