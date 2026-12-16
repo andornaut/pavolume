@@ -40,7 +40,7 @@ jobs:
       - name: Set up Docker
         uses: docker/setup-docker-action@v5.7.0
         with:
-          version: v29.9.3
+          version: v29.10.2
       - name: Set up Buildx
         uses: docker/setup-buildx-action@v4.4.1
         with:
@@ -61,7 +61,7 @@ jobs:
       - name: Set up Docker
         uses: docker/setup-docker-action@v5.7.0
         with:
-          version: v29.9.3
+          version: v29.10.2
       - name: Run lint
         shell: bash
         run: |
@@ -82,7 +82,7 @@ jobs:
           npm ci --prefix /scratch/markdown --ignore-scripts --no-audit --no-fund --maxsockets=1
           /scratch/markdown/node_modules/.bin/markdownlint-cli2
           '
-          stock_readonly koalaman/shellcheck:v0.11.0 /bin/shellcheck -x -P SCRIPTDIR \
+          stock_readonly koalaman/shellcheck:v0.12.0 /bin/shellcheck -x -P SCRIPTDIR \
               tests/container/stock tests/container/check-stock tests/container/compiler \
               tests/container/python tests/container/markdown
           stock_finish

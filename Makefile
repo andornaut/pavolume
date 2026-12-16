@@ -31,7 +31,7 @@ clean:
 .PHONY: all debug default install uninstall clean
 
 MARKDOWN_IMAGE := node:24.24.0
-SHELLCHECK_IMAGE := koalaman/shellcheck:v0.11.0
+SHELLCHECK_IMAGE := koalaman/shellcheck:v0.12.0
 
 export MARKDOWN_IMAGE SHELLCHECK_IMAGE
 export CHECK_TIMEOUT_SECONDS CHECK_MEMORY CHECK_SCRATCH_SIZE CHECK_WORK_SIZE CHECK_TMP_SIZE
