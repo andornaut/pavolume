@@ -49,7 +49,7 @@ pavolume -sf "S%s" -v 50
 
 ## Verification
 
-Run `make check` for containerized lint and C compilation. Stock images run the static checks. A compiler image provides PulseAudio headers
+Run `make check` for containerized lint, a Prettier format check and C compilation. Stock images run the static checks. A compiler image provides PulseAudio headers
 for the C build. No unit test suite is declared.
 
 The native `make`, `make all` and `make debug` commands compile locally.

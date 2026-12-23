@@ -80,6 +80,7 @@ jobs:
           mkdir -p /scratch/markdown
           cp tests/container/package.json tests/container/package-lock.json /scratch/markdown/
           npm ci --prefix /scratch/markdown --ignore-scripts --no-audit --no-fund --maxsockets=1
+          /scratch/markdown/node_modules/.bin/prettier --check .
           /scratch/markdown/node_modules/.bin/markdownlint-cli2
           '
           stock_readonly koalaman/shellcheck:v0.12.0 /bin/shellcheck -x -P SCRIPTDIR \
